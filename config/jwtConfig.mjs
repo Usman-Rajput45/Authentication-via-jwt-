@@ -1,0 +1,1 @@
+export const JWT_SECRET = "Our Secrete key Works here..."
